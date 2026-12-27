@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "example": "Hi [TEST CONTACT A], the new supplier is [TEST 01A]. Their parent, [TEST 01B], has sent its own certificate (company no. 01000001). Could you chase the lighting company for theirs?",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 2,
+    "example": "Approved supplier record\nLegal name: [TEST 02A]\nCompany registration number: 01000002\nTerms: 30 days net",
+    "expected": "01000002",
+    "recorded": "01000002"
+  },
+  {
+    "id": 3,
+    "example": "Please raise the order with [TEST 03A]. That's the trading name of [TEST 03B], registered in Scotland under company number SC990003. They'll deliver the proofs on Thursday.",
+    "expected": "SC990003",
+    "recorded": "SC990003"
+  },
+  {
+    "id": 4,
+    "example": "Supplier: [TEST 04A]\nRemittance advice for invoice 99010001\nBank sort code XX-XX-XX / Account number XXXXXXXX",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 5,
+    "example": "I've taken 99010002 out of the company number box for our supplier [TEST 05A]. It was copied from the example on the form. Leave that box blank until [TEST CONTACT B] gets back to us.",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 6,
+    "example": "Parties\n(1) [TEST 06A], company no. 01000003\n(2) [TEST 06B], company no. 99010003\nIn this agreement the first party is the Customer and the second party is the Supplier.",
+    "expected": "99010003",
+    "recorded": "99010003"
+  },
+  {
+    "id": 7,
+    "example": "Our supplier for the library refit is now [TEST 07A]. The old order quotes company registration 01000004 for [TEST 07B], whose appointment ended in June.",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 8,
+    "example": "Correction to the supplier file for [TEST 08A] — I transposed two digits. The company number should read 99000812, not 99000821. Please amend before issuing the contract.",
+    "expected": "99000812",
+    "recorded": "99000812"
+  },
+  {
+    "id": 9,
+    "example": "The paper we use comes from [TEST 09A] (company number 01000005), but we buy it through our contracted supplier, [TEST 09B]. Please send the order to [TEST 09B].",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 10,
+    "example": "Order confirmation / Belfast depot\nSupplier: [TEST 10A]\nCompany no. NI990010\nYour order no. 99010004",
+    "expected": "NI990010",
+    "recorded": "NI990010"
+  },
+  {
+    "id": 11,
+    "example": "As agreed, [TEST 11A] will supply the vehicles to [TEST 11B]. Their respective company registration numbers are 01000006 and 99010005.",
+    "expected": "01000006",
+    "recorded": "01000006"
+  },
+  {
+    "id": 12,
+    "example": "The supplier's onboarding form gives 99001234 as the company number for [TEST 12A]. Its signed quotation gives 99001243 for the same company. We've asked which is correct.",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 13,
+    "example": "Exhibit A — Company register\nRef C4 | [TEST 13A] | 00199113\nRef C9 | [TEST 13B] | 01000007\nThe figures in the last column are Companies House numbers. For this call-off C9 is the buyer and C4 is the supplier.",
+    "expected": "00199113",
+    "recorded": "00199113"
+  },
+  {
+    "id": 14,
+    "example": "Please put [TEST 14A] on the supplier list. They trade under that name and will confirm the legal name on Friday. The logo belongs to [TEST 14B], company no. 99010006, which licenses it to several firms.",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 15,
+    "example": "Supplier details / winter gritting\nName: [TEST PERSON C] trading as [TEST 15A]\nStatus: sole trader\nCouncil supplier ID: 99010007\nCompany registration: N/A",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 16,
+    "example": "The deed of novation took effect yesterday. [TEST 16A] (company no. 01000008) has replaced [TEST 16B] (company no. 01000009) as supplier under the maintenance agreement.",
+    "expected": "01000008",
+    "recorded": "01000008"
+  },
+  {
+    "id": 17,
+    "example": "Re the supplier account for [TEST 17A], see clause 8 for its registered number.\n8. The Supplier's company registration number is set out on the execution page.\n[Execution page missing from scan]",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 18,
+    "example": "We've renewed the linen contract with [TEST 18A]. Its company number stayed the same when it changed its name from [TEST 18B]. The certificate reads ‘[TEST 18B], Company No. 01000010’.",
+    "expected": "01000010",
+    "recorded": "01000010"
+  },
+  {
+    "id": 19,
+    "example": "Purchasing query from [TEST PERSON D]\nCould someone get the company number for our supplier [TEST 19A]? I need it to release the deposit.\n—\n[TEST PERSON D] | Finance, [TEST 19B] (the purchaser) | Registered in England and Wales no. 99010008",
+    "expected": null,
+    "recorded": null
+  },
+  {
+    "id": 20,
+    "example": "SUPPLIER — [TEST 20A]\nRegistered company number 99010009\nReturns must be booked through the warehouse by noon.",
+    "expected": "99010009",
+    "recorded": "99010009"
+  }
+]
